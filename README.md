@@ -172,7 +172,7 @@ class MahanshGaur:
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=mahanshstarktech&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=00ff88&icon_color=00ff88&text_color=c9d1d9&include_all_commits=true&count_private=true" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=mahanshstarktech&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=00ff88&icon_color=00ff88&text_color=c9d1d9&include_all_commits=true&count_private=true&custom_title=GitHub+Stats" />
   <img width="49%" src="https://streak-stats.demolab.com/?user=mahanshstarktech&theme=github-dark-blue&hide_border=true&background=0d1117&ring=00ff88&fire=00ff88&currStreakLabel=00ff88" />
 </div>
 
@@ -181,7 +181,7 @@ class MahanshGaur:
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mahanshstarktech&theme=github-compact&bg_color=0d1117&color=00ff88&line=00ff88&point=ffffff&area=true&hide_border=true" width="98%"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mahanshstarktech&theme=github-compact&bg_color=0d1117&color=00ff88&line=00ff88&point=ffffff&area=true&hide_border=true&custom_title=My+Contribution+Graph" width="98%"/>
 </div>
 
 ---
